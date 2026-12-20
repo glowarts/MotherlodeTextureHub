@@ -34,7 +34,7 @@ const byKey = new Map();
 
 /* ---------- boot ------------------------------------------------------ */
 
-fetch("data/catalog.json?v=f7784db4")
+fetch("data/catalog.json?v=79747dec")
   .then((r) => {
     if (!r.ok) throw new Error(r.status);
     return r.json();
